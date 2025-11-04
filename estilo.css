@@ -1,0 +1,86 @@
+/* === ESTILO GERAL === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffe6f0;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  background-color: #ffb6c1;
+  padding: 40px 20px;
+  color: #fff;
+  position: relative;
+}
+
+header .logo {
+  width: 120px;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin: 10px 0;
+}
+
+header p {
+  font-size: 1.1em;
+}
+
+/* === SEÇÕES === */
+section {
+  background-color: #ffd6e0;
+  margin: 40px auto;
+  padding: 40px;
+  max-width: 1000px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.5);
+  position: relative;
+}
+
+section h2 {
+  color: #d63384;
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+section ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1em;
+  color: #4a004a;
+}
+
+section li {
+  background-color: #f8b6c1;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin: 10px 0;
+  box-shadow: 0 0 10px rgba(255, 182, 193, 0.6);
+}
+
+/* === IMAGENS === */
+.fita, .foto {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+}
+
+/* === SEÇÕES ESPECÍFICAS === */
+.home, .sintomas, .prevencao, .apoio {
+  border-left: 10px solid #ff69b4;
+}
+
+/* === RODAPÉ === */
+footer {
+  text-align: center;
+  background-color: #ffb6c1;
+  color: #fff;
+  padding: 20px;
+  font-size: 1em;
+  margin-top: 40px;
+}
